@@ -1,0 +1,34 @@
+@media only screen and (min-width: 38rem){
+    header {
+        display: flex;
+    }
+    .hamburger {
+        display: none;
+    }
+    .navigation {
+        display: block;
+        margin-left: auto;
+        justify-content: space-between;
+    }
+    .navigation ul {
+        display: flex;
+    }
+    .navigation li {
+        display: block;
+    }
+    .navigation a {
+        display: block;
+        border: none;
+    }
+
+    .hero h1 {
+        top: 7%;
+        font-size: 2.5rem;
+    }
+    
+
+   
+    .buttons {
+        flex-direction: row;
+    }
+}
