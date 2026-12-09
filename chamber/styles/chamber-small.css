@@ -248,7 +248,98 @@ article.list .card img {
     text-align: center;
     font-size: 2.0rem;
 }
+.main-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.main-form h1 {
+    color: var(--text-dark);
+}
 
+.membership-level {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    color: var(--text-dark);
+    animation: formMy 2s ease-out;
+}
+@keyframes formMy {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nonprofit-level,
+.bronze-level,
+.silver-level,
+.gold-level {
+    background-color: var(--secondary-color);
+    border-radius: 10px 30px 10px 30px;
+    padding: 5px;
+    
+    text-align: center;
+    margin: 20px;
+} 
+.membership-level button{
+    color: var(--text-card);
+}
+dialog {
+    padding: 10px;
+}
+#closeModal {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    
+} 
+label {
+    display: block;
+    margin-left: 10px;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    display: block;
+    border-radius: 5px;
+    margin-left: 10px;
+    
+}
+input[type="submit"]{
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    border-radius: 15px;
+    width: 60%;
+    margin: 10px;
+}
+textarea {
+    display: block;
+    width: 80%;
+    border-radius: 10px;
+}
+.join-form h2 {
+    color: var(--text-dark);
+} 
+.designOne{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--text-dark);
+}
+
+#results {
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    background-color: var(--secondary-color);
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+}
 
 footer {
     background-color: var(--primary-color);
