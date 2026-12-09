@@ -22,10 +22,13 @@
     }
 
     .hero h1 {
-        top: 7%;
+        top: 10%;
+        left: 22%;
         font-size: 2.5rem;
     }
-    
+    #join {
+        left: 40%;
+    }
 
    
     .buttons {
