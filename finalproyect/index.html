@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles/final-small.css"/>
     <link rel="stylesheet" href="styles/final-medium.css">
@@ -37,41 +37,29 @@
     </header>
     
     <main>
-        <h1>Mediterranea Orchestra</h1>
-        
-        <h2>Site purpose</h2>
-        <p>
-            The website will aim to share information about the various courses offered 
-            for learning to play string, percussion, and wind instruments,
-            showing the different levels and promoting the beauty of music.       
-        </p>
-        <h2>Scenarios</h2>
-        <p>
-            What courses are offered?
-            How can I join the orchestra?
-        </p> 
-
-        <h2>Color Schema</h2> 
-        <p>
-        
-            --primary-color: #de7c5a; header background
-            --secondary-color: #570000;  nav background
-            --text: #280000; header, h1
-            --text-card: #b10f2e; nav
-            --text-light: #fff; nav
-        </p>
-        
-        <h2>Tipograpgy</h2>
-        <p>
-    
-            font-family: "Roboto", sans-serif;
-        </p>
-        
-        <section>
-
-            <h2>Wireframe</h2>
-            <img src="images/wireframe.png" alt="wireframe">
+        <section class="hero">
+            <h1>Mediterranea Orchestra</h1>
+            <button onclick="window.location.href='join.html'" id="join">Join the Orchestra</button>
+            <picture>
+                <source srcset="images/hero2f-large.webp" media="(min-width: 1000px)">
+                <source srcset="images/hero-medium.webp" media="(min-width: 500px)">
+                <img src="images/hero-small.webp" alt="Mediterranea Orchestra" loading="lazy" width="500" height="250">
+            </picture>
+            <h2>Orchestra school</h2>
+            <p>It benefits more than 200 children and adolescents each year, 
+            providing them with the opportunity to discover a vocation in music and a means 
+            for their holistic development—both individually and collectively.</p>
         </section>
+        <section>
+            <h2>Course Levels</h2>
+            <div class="buttons">
+                <button id="beginner">Beginner</button>
+                <button id="intermediate">Intermediate</button>
+                <button id="advanced">Advanced</button>
+            </div> 
+            <dialog id="course-details"></dialog>
+        </section>
+
          
             
     </main>
