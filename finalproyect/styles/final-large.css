@@ -2,14 +2,12 @@
     header {
         display: flex;
     }
-
     .hamburger {
         display: none;
     }
     .navigation {
         display: block;
-        margin-left: auto;
-        justify-content: space-between;
+        margin-right: 20px;  
     }
     .navigation ul {
         display: flex;
@@ -31,6 +29,7 @@
         left: 10%;
         font-size: 3.5rem;
     }
+    
     #join {
         top: 25%;
         left: 10%;
@@ -55,8 +54,31 @@
     .buttons {
         flex-direction: row;
     }
-
-    
+    .main-form {
+       
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    .main-form h1 {
+        grid-column: 1 / -1;
+        text-align: left;
+        grid-row: 1;
+        justify-self: start;
+    }
+    #results {
+        width: 50%;
+    }
+    #allInstruments {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 5px;
+        gap: 5px;
+    }
+    #allInstruments div:hover {
+        transform: scale(1.02);
+	    box-shadow: 0 10px 50px var(--accent-color);
+    }
 
     .footer-container {
         grid-template-columns: 1fr auto 1fr;
