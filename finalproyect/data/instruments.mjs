@@ -43,7 +43,7 @@ export const instruments = [
             "classification": "Wind instruments"
         },
         {
-            "name": "clarinet",
+            "name": "Clarinet",
             "description": "Uses a single reed attached to the mouthpiece and a system of keys; it covers a wide range, from warm, low-pitched notes to bright, high-pitched ones",
             "image_url": "clarinet.webp",
             "classification": "Wind instruments" 
