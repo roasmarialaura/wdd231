@@ -61,6 +61,7 @@ header span {
 }
 .navigation a {
     display: block;
+
     padding: .8rem 10px;
     color: var(--text-dark);
     text-decoration: none;
@@ -106,6 +107,9 @@ header span {
 }
 .hero h2 {
     color: var(--text-card);
+    text-align: center;
+}
+h1 {
     text-align: center;
 }
 h2 {
@@ -167,6 +171,93 @@ dialog button {
   padding: .5rem 1rem;
   border: 1px solid var(--secondary-color);
 }
+.main-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+label {
+    display: block;
+    margin-left: 10px;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    display: block;
+    border-radius: 5px;
+    margin-left: 10px;
+    
+}
+input[type="submit"]{
+    background-color: var(--primary-color);
+    color: var(--text);
+    border-radius: 15px;
+    width: 60%;
+    margin: 10px;
+}
+.join-form h2 {
+    color: var(--text-card);
+} 
+.designOne{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--text-card);
+}
+
+#results {
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    background-color: var(--primary-color);
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+}
+#visitMessage {
+    color: var(--text-card);
+    text-align: center;
+    font-size: 2.0rem;
+}
+
+#allInstruments div{
+    margin: 0.5rem 3px;
+    border: 1px solid var(--secondary-color);
+    background-color: var(--primary-color);
+    border-radius: 8px;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-areas: 
+    "name"
+    "photo"
+    "description"
+    "classification";
+} 
+#allInstruments div h2 {
+    margin: 1rem 10px;
+    grid-area: name;
+    color: var(--text-dark);
+
+} 
+#allInstruments div img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    grid-area: photo;
+
+}
+#allInstruments div p {
+    margin: 1rem 10px;
+    grid-area: description;
+    color: var(--text-dark);
+}
+#allInstruments div h3 {
+    grid-area: classification;
+    text-align: center;
+}
+
+
+
 
 
 footer {
@@ -195,4 +286,5 @@ footer h2 {
 .social img {
     width: 35px;
     height: auto;
+    
 }
