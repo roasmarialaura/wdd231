@@ -34,4 +34,19 @@
     .buttons {
         flex-direction: row;
     }
+    #allInstruments div{
+        display: grid;
+        grid-template-columns: 300px 1fr;
+        grid-template-areas: 
+        "photo name"
+        "photo description"   
+        "photo classification";
+        align-items: center;
+    } 
+    #allInstruments div img {
+        width: 100%;
+        height: 220px;
+        object-fit: contain;
+        grid-area: photo;
+    }
 }
