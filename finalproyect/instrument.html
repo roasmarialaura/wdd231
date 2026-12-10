@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD231 - Web Fronted Development I - Maria Laura Roas - Final Project</title>
+    <meta name="description" content="WDD231 - Web Fronted Development - Maria Laura Roas- Home Page">
+    <meta name="author" content="Maria Laura Roas">
+    
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+   
+    <link rel="stylesheet" href="styles/final-small.css"/>
+    <link rel="stylesheet" href="styles/final-medium.css">
+    <link rel="stylesheet" href="styles/final-large.css"/>
+
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/nav.js" defer></script>
+    <script type="module" src="scripts/instruments.js"></script>
+
+</head>
+<body>
+    <header>
+        <img src="images/logomo.svg" alt="site logo" width="45" height="45">
+        <span>Mediterranea Orchestra</span>
+        <button id="nav-button" class="hamburger" aria-label="navigation"></button>
+    
+        <nav id="nav-bar" class="navigation">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="current"><a href="#">Instruments</a></li>
+            <li><a href="join.html">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Instruments</h1>
+        <h2 id="visitMessage"></h2>
+        <article id="allInstruments"></article>
+        
+    </main>
+
+    
+    <footer>
+        <div class="footer-container">
+            <section class="contact">
+                <h2>Mediterranea Orchestra</h2>
+                <p>orquestamediterraneacordoba@gmail.com</p>
+                <p>Cordoba South, 5017</p>
+                
+            </section>
+            <section class="social">
+                <a href="https://www.linkedin.com/in/maria-laura-roas-2675a4381" target="_blank"><img src="images/linkedin.svg" alt="linkedin" width="16" height="16"></a>
+                <a href="https://www.instagram.com/orquestamediterranea/?hl=es" target="_blank"><img src="images/instagram.svg" alt="instagram" width="16" height="16"></a>
+                <a href="https://www.facebook.com/orquestamediterranea/?locale=es_LA" target="_blank"><img src="images/facebook1.svg" alt="facebook" width="16" height="16"></a>
+                 </section>
+            <section class="info">
+                <p>WDD231 - Class Project</p>
+                <p>Maria Laura Roas</p>
+                <p>    
+                    <span id="currentYear"></span>                           
+                </p>
+                <p>
+                    <span id="lastModified"></span> 
+                </p>
+            </section>
+    </footer>   
+</body>
+</html>
